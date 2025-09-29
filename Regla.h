@@ -1,12 +1,13 @@
 #pragma once
-#include "utils.h"
 #include <string>
 #include <vector>
-class Regla{
-	private:
+class Regla {
+  private:
+    std::vector<std::string> condiciones;
+    std::string consecuencia;
 
-		std::string condicion;
-		std::vector<Conector> conectores;
-		std::string consecuencia;
-
+  public:
+    Regla(const std::vector<std::string> &conds, const std::string &cons);
+    std::vector<std::string> getCondiciones() const;
+    std::string getConsecuencia() const;
 };
